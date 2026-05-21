@@ -1,0 +1,10 @@
+[package]
+name = "reproduce-reentry"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+dioxus = { path = "../fuzzing/packages/dioxus", features = ["web"] }
+tracing = "0.1.41"
+tracing-wasm = "0.2.1"

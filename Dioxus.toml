@@ -1,0 +1,7 @@
+[application]
+name = "reproduce-reentry"
+default_platform = "web"
+out_dir = "dist"
+
+[web.app]
+title = "reproduce reentry"
